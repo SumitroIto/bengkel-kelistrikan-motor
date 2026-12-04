@@ -1,4 +1,4 @@
-# 🛵 Aplikasi Diagnosa Bengkel Pak Sumitro
+# 🛵 Aplikasi Diagnosa Kelistrikan Motor
 ### SMK Azzahra Sepatan
 
 Aplikasi AI untuk diagnosa kelistrikan sepeda motor, dibuat dari NOL oleh Pak Sumitro, Guru Kelistrikan Sepeda Motor SMK Azzahra Sepatan.
