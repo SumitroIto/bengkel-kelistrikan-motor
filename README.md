@@ -4,7 +4,7 @@
 Aplikasi AI untuk diagnosa kelistrikan sepeda motor, dibuat dari NOL oleh Pak Sumitro, Guru Kelistrikan Sepeda Motor SMK Azzahra Sepatan.
 
 Aplikasi ini bisa dibuka di HP siapa saja lewat link:
-**https://s.id/ayecE**
+**https://s.id/Em55b**
 
 ---
 
